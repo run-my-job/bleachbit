@@ -1,15 +1,9 @@
 name: Update translation in org.bleachbit.BleachBit.desktop
 
-on:
-  push:
-    branches:
-      - master
-    paths:
-      - 'po/*.po' # translation changed
-
+on: push
 jobs:
   update-desktop:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout code
